@@ -1,0 +1,16 @@
+2.3a High
+2.3b 1000/0.001=1000000
+
+2.4a C
+
+2.5a C
+2.5b A
+
+How does the modulated signal change with an increase in the duty cycle?
+
+Can you suggest why the oscilloscope displays a d.c. level when the Duty
+Cycle Selector Switch is in position 0?
+
+2.6a B
+
+3.9a 4.8Vp-p
